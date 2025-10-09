@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lobster&display=swap&#39');
+
+:root {
+    --aureolin: #ffee32ff;
+    --jonquil: #ffd100ff;
+    --eerie-black: #202020ff;
+    --davys-gray: #4d4d4dff;
+    --texto: "Josefin Sans", sans-serif;
+    --título: "Lobster", sans-serif;
+    }
+    body{
+    background-color: var(--davys-gray) ;
+    font-family: var(--texto);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+    main{
+        margin-top: 20px;
+        max-width: 90%;
+        text-align: center;
+    }
+    button{
+        font-family: var(--título);
+        background-color: var(--aureolin);
+        color: var(--jonquil);
+        border: 2px solid var(--eerie-black);
+        padding: 20px 30px;
+        
+    }
