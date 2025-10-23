@@ -30,3 +30,16 @@
         padding: 20px 30px;
         
     }
+    button:hover{
+
+        background-color: var(--jonquil);
+        color: var(--davys-gray);
+        transition: 0.5s;
+    }
+    .passo{
+        font-size: 24px;
+        display: none;
+    }
+    .passo.ativo{
+        display: block;
+    }
